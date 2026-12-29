@@ -1,0 +1,33 @@
+name: Post to social
+on:
+  schedule:
+    - cron: '20 13 * * *'   # 6:50 pm IST; GitHub may start a few minutes late
+  workflow_dispatch:
+    inputs:
+      dry_run: {type: boolean, default: true, description: Test without posting}
+      post_date: {type: string, required: false, description: 'YYYY-MM-DD, blank = today'}
+permissions: {contents: write}
+concurrency: {group: post}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests==2.32.3
+      - run: python publish.py
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          POST_DATE: ${{ inputs.post_date }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      - if: always()
+        run: |
+          git config user.name autoposter
+          git config user.email autoposter@users.noreply.github.com
+          git add posted.json
+          git diff --cached --quiet || (git commit -m "record posts" && git push)
