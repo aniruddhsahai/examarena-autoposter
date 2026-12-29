@@ -1,0 +1,62 @@
+[
+ {
+  "date": "2026-12-29",
+  "type": "carousel",
+  "images": [
+   "1_tue_slide1.jpg",
+   "1_tue_slide2.jpg",
+   "1_tue_slide3.jpg",
+   "1_tue_slide4.jpg",
+   "1_tue_slide5.jpg",
+   "1_tue_slide6.jpg",
+   "1_tue_slide7.jpg"
+  ],
+  "video": "1_tue_youtube.mp4",
+  "title": "Which NISM exam for which job?",
+  "caption": "Which NISM exam matches the job you want? Swipe, then save this list.\nEvery NISM course on Exam Arena is ₹449, one-time: examarena.online/nism-courses\nComment your exam number and tell us your target role.\n#NISM #NISMExam #FinanceCareer #MutualFunds #ResearchAnalyst #ExamArena",
+  "ai": false
+ },
+ {
+  "date": "2026-12-30",
+  "type": "reel",
+  "images": [],
+  "video": "2_wed_study_plan_reel.mp4",
+  "title": "Study plan vs reality: kal se pakka",
+  "caption": "\"Kal se pakka\" gang, attendance lagao. 😂\nTag that one friend. Aaj bas 1 mock test: examarena.online/mock-tests\n#StudentLife #ExamMemes #SSC #RRB #BankingExams #ExamArena",
+  "ai": false
+ },
+ {
+  "date": "2026-12-31",
+  "type": "reel",
+  "images": [],
+  "video": "3_thu_quiz_reel.mp4",
+  "title": "Up 20% then down 20%: can you solve it?",
+  "caption": "Bina calculator, 10 second. A, B, C ya D? Pehle comment karo, phir answer dekho. 👇\nPractice free: examarena.online/mock-tests\n#MathsTrick #Percentage #SSCCGL #RRBNTPC #IBPS #ExamArena",
+  "ai": false
+ },
+ {
+  "date": "2027-01-01",
+  "type": "reel",
+  "images": [],
+  "video": "4_fri_rs1_trial_reel.mp4",
+  "title": "Exam Arena All-Access: 1-day trial for ₹1",
+  "caption": "Naya saal, nayi taiyari! 🎯 All-Access 1-day trial sirf ₹1.\nUske baad plans ₹499 for 6 months ya ₹699 per year se. Plans auto-renew; cancel anytime from your profile. Terms checkout par dekhein.\nexamarena.online/all-access\n#ExamArena #SSC #BankingExams #RRB #UPSC",
+  "ai": true
+ },
+ {
+  "date": "2027-01-04",
+  "type": "carousel",
+  "images": [
+   "5_mon_slide1.jpg",
+   "5_mon_slide2.jpg",
+   "5_mon_slide3.jpg",
+   "5_mon_slide4.jpg",
+   "5_mon_slide5.jpg",
+   "5_mon_slide6.jpg"
+  ],
+  "video": "5_mon_youtube.mp4",
+  "title": "4-week study plan for 2027",
+  "caption": "2027 ka 4-week study plan. Save karo aur aaj se Week 1 shuru. 📌\nFree starter mock tests: examarena.online/mock-tests\n#StudyPlan #SSCPreparation #BankingPreparation #RRBPreparation #ExamArena",
+  "ai": false
+ }
+]
