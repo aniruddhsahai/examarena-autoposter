@@ -1,0 +1,102 @@
+[
+ {
+  "date": "2026-12-31",
+  "type": "carousel",
+  "images": [
+   "1_tue_slide1.jpg",
+   "1_tue_slide2.jpg",
+   "1_tue_slide3.jpg",
+   "1_tue_slide4.jpg",
+   "1_tue_slide5.jpg",
+   "1_tue_slide6.jpg",
+   "1_tue_slide7.jpg"
+  ],
+  "video": "1_tue_youtube.mp4",
+  "title": "Which NISM exam for which job?",
+  "caption": "Which NISM exam matches the job you want? Swipe, then save this list.\nEvery NISM course on Exam Arena is ₹449, one-time: examarena.online/nism-courses\nComment your exam number and tell us your target role.\n#NISM #NISMExam #FinanceCareer #MutualFunds #ResearchAnalyst #ExamArena",
+  "ai": false,
+  "sha256": {
+   "1_tue_slide1.jpg": "f2e2ceaf3a919d18d5e06b47cb04146cb36c6f0eac0ce02f82ddeee4d70a9177",
+   "1_tue_slide2.jpg": "c764e91bc08b3d8b6b09c7d527b7f022f4bb9db3babde1446c8b22ce0d82fca9",
+   "1_tue_slide3.jpg": "5c679b2a3b7f15e9d923a85f83320c3cc8e207bfb3570ea5a09812c971323f38",
+   "1_tue_slide4.jpg": "6bd5c29c82a50f0653e1e7f71da27bc2105d7f947b608cf8007bb329e03617c8",
+   "1_tue_slide5.jpg": "07ec73b235c38190be34c5c1d17333bd063d9bed8662dfd71bc2e3da770ab9c3",
+   "1_tue_slide6.jpg": "4454eb1af4f2bcaa1730a5c4bd50e7f12f88461d2e95ea7e7760c8b4117fc29e",
+   "1_tue_slide7.jpg": "b86a4c042e1ad08cd1ee27055111a6d1897dd991b0b8af35487650a356bce4b2",
+   "1_tue_youtube.mp4": "d0aac7ddbb660d8d4c077d7b3f92b2f67fc94b6575a921bf726acc30ca675e95"
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "type": "reel",
+  "images": [],
+  "video": "2_wed_study_plan_reel.mp4",
+  "title": "Study plan vs reality: kal se pakka",
+  "caption": "\"Kal se pakka\" gang, attendance lagao. 😂\nTag that one friend. Aaj bas 1 mock test: examarena.online/mock-tests\n#StudentLife #ExamMemes #SSC #RRB #BankingExams #ExamArena",
+  "ai": false,
+  "sha256": {
+   "2_wed_study_plan_reel.mp4": "ab16f88192c98f1923ab15a0262aa1302af192a052aeb1fc1641c153d2490f9f"
+  }
+ },
+ {
+  "date": "2027-01-04",
+  "type": "reel",
+  "images": [],
+  "video": "3_thu_quiz_reel.mp4",
+  "title": "Up 20% then down 20%: can you solve it?",
+  "caption": "Bina calculator, 10 second. A, B, C ya D? Pehle comment karo, phir answer dekho. 👇\nPractice free: examarena.online/mock-tests\n#MathsTrick #Percentage #SSCCGL #RRBNTPC #IBPS #ExamArena",
+  "ai": false,
+  "sha256": {
+   "3_thu_quiz_reel.mp4": "a7c67e01374e101fb8ffb5d95e6c79c80faa2d27a14fc2d630a90026b7903d72"
+  }
+ },
+ {
+  "date": "2027-01-05",
+  "type": "reel",
+  "images": [],
+  "video": "4_fri_rs1_trial_reel.mp4",
+  "title": "Exam Arena All-Access: 1-day trial for ₹1",
+  "caption": "Naya saal, nayi taiyari! 🎯 All-Access 1-day trial sirf ₹1.\nUske baad plans ₹499 for 6 months ya ₹699 per year se. Plans auto-renew; cancel anytime from your profile. Terms checkout par dekhein.\nexamarena.online/all-access\n#ExamArena #SSC #BankingExams #RRB #UPSC",
+  "ai": true,
+  "sha256": {
+   "4_fri_rs1_trial_reel.mp4": "d7ecc63d3746abe6f1440c70371c1535f61b85ecba318c0b5587f88a293015d5"
+  }
+ },
+ {
+  "date": "2027-01-06",
+  "type": "carousel",
+  "images": [
+   "5_mon_slide1.jpg",
+   "5_mon_slide2.jpg",
+   "5_mon_slide3.jpg",
+   "5_mon_slide4.jpg",
+   "5_mon_slide5.jpg",
+   "5_mon_slide6.jpg"
+  ],
+  "video": "5_mon_youtube.mp4",
+  "title": "4-week study plan for 2027",
+  "caption": "2027 ka 4-week study plan. Save karo aur aaj se Week 1 shuru. 📌\nFree starter mock tests: examarena.online/mock-tests\n#StudyPlan #SSCPreparation #BankingPreparation #RRBPreparation #ExamArena",
+  "ai": false,
+  "sha256": {
+   "5_mon_slide1.jpg": "85a07f01fea3e81cb52f7953f3d26907677f81283e63bde59bbb02622ddf7f4b",
+   "5_mon_slide2.jpg": "3475f79fe1d41815362b91246f3dbe8ea4172c37d18b9c75ba145d602c4bd24b",
+   "5_mon_slide3.jpg": "64ab15c593128abb336490c842a353d3ca15a321bfd388970dc9e181ccdcc088",
+   "5_mon_slide4.jpg": "dbf96cd678fbec3d64c0371e31115068210baf2839cbc363b7a9117d0f007e6d",
+   "5_mon_slide5.jpg": "3068c6a88ff7522a709396ecd360f97f810dc6229acb90cfb329d59fdf747b6e",
+   "5_mon_slide6.jpg": "390dee6fe3a4da4ad0ff24c2414fcc3d914edb45a381b4cea0979bd7aff23955",
+   "5_mon_youtube.mp4": "3528dd3e0b3c17e1d39f68595fbfe623682b214044697716701497e814c3b6bd"
+  }
+ },
+ {
+  "date": "2027-01-07",
+  "type": "reel",
+  "images": [],
+  "video": "2_wed_study_plan_reel.mp4",
+  "title": "Study plan vs reality: kal se pakka",
+  "caption": "\"Kal se pakka\" gang, attendance lagao. 😂\nTag that one friend. Aaj bas 1 mock test: examarena.online/mock-tests\n#StudentLife #ExamMemes #SSC #RRB #BankingExams #ExamArena",
+  "ai": false,
+  "sha256": {
+   "2_wed_study_plan_reel.mp4": "ab16f88192c98f1923ab15a0262aa1302af192a052aeb1fc1641c153d2490f9f"
+  }
+ }
+]
